@@ -6,7 +6,8 @@ Here are some features we plan to support in the shortest time possible! :)
 1. [[Article manager]]
 2. [[Article editor]]
 3. [[LiBRE! Workflow]]
-4. ...
+4. [[ePUB editor]]
+5. ...
 
 ## Other features and dev guidelines
 1. Full automated tests (TDD) - http://www.obeythetestinggoat.com/
