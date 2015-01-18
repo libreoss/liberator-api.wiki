@@ -10,12 +10,13 @@ Here are some features we plan to support in the shortest time possible! :)
 5. ...
 
 ## Tools and versions
-(This versions are tested and are working fine. Older may work, too... Find it out!)
 1. Django 1.7.x
 2. Python 3.x
 3. Vagrant 1.7.2
 4. Virtualbox 4.3
 5. Ansible 1.8.2
+
+(This versions are tested and are working fine. Older may work, too... Find it out!)
 
 ## Other features and dev guidelines
 1. Full automated tests (TDD) - http://www.obeythetestinggoat.com/
