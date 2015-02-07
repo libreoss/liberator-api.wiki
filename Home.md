@@ -6,6 +6,8 @@ Here are some features we plan to support in the shortest time possible! :)
 
 Liberator provides a REST API for writing frontends. Specification is still in the design phase but here's what we have for now. [[rest-api-v1]]
 
+Current desing docs are here: https://etherpad.mozilla.org/TNO2UUGGGf
+
 API can be accessed on this URL: http://192.168.66.6:8080/api/v1
 
 - /articles/
