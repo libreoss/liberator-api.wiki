@@ -2,11 +2,28 @@ Welcome to the liberator wiki!
 
 Here are some features we plan to support in the shortest time possible! :)
 
+## Liberator REST API
+
+Liberator provides a REST API for writing frontends. Specification is still in the design phase but here's what we have for now. [[rest-api-v1]]
+
+API can be accessed on this URL: http://192.168.66.6:8080/api/v1
+
+- /articles/
+- /articles/:id
+- /articles/:id/content
+- /articles/:id/content/:id
+
 ## Apps
-1. [[Article manager]]
-2. [[Article editor]]
-3. [[LiBRE! Workflow]]
-4. [[ePUB editor]]
+
+Apps are actually different perspectives for users which will be available through the libreoss/liberator-web-frontend.
+
+Current mockups are here, and they are still under development. 
+You can find them here: https://moqups.com/hardi.nikola@gmail.com/QAcmMVau
+
+1. [[Article Archive]]
+2. [[Create New Article]]
+3. [[Edit Article Content]]
+4. [[Liberator Dashboard]]
 5. ...
 
 ## Tools and versions
