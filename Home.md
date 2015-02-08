@@ -15,7 +15,19 @@ API can be accessed on this URL: http://192.168.66.6:8080/api/v1
 - [[/articles/:id/content | articles_id_content]]
 - [[/articles/:id/content/:id | articles_id_content_id]]
 
-## Apps
+## Automated Testing
+
+We have 2 kinds of tests:
+ - functional tests
+ - unit tests
+
+Functional tests are writen in the Gherking language and they are basically user stories. They can be run with Python Behave. Just enter the `bdd` dir and run `behave`. They consist of `.feature` files and `steps`. `Steps` are driving Firefox with Selenium web driver. 
+
+Unit tests are other kind of tests, which are run with Nose. Their main purpose for now is to test if REST API is working as expected. You can run them with `./manage.py test`.
+
+Feel free to write new tests or ask for any help on how to write them. 
+
+## Apps Description
 
 Apps are actually different perspectives for users which will be available through the libreoss/liberator-web-frontend.
 
