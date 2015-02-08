@@ -10,10 +10,10 @@ Current desing docs are here: https://etherpad.mozilla.org/TNO2UUGGGf
 
 API can be accessed on this URL: http://192.168.66.6:8080/api/v1
 
-- [[/articles/ | articles]]
-- [[/articles/:id | articles_id]]
-- [[/articles/:id/content | articles_id_content]]
-- [[/articles/:id/content/:id | articles_id_content_id]]
+- [[/articles/ | api_articles]]
+- [[/articles/:id | api_articles_id]]
+- [[/articles/:id/content | api_articles_id_content]]
+- [[/articles/:id/content/:id | api_articles_id_content_id]]
 
 ## Automated Testing
 
