@@ -15,10 +15,13 @@ Retrieves IDs for content per language with given max count (also per language).
 }
 <---
 [ 
-  { "language" : "sr_lat", 
+  { 
+    "language" : "sr_lat", 
     "content"  : [{"id" : 128, "revision" : 8, "author" : "Revision Author", "time" : 12387912},
                   {"id" : 127, "revision" : 7, "author" : "Revision Author", "time" : 12384723},]
-  { "language" : "sr_cir",
+  }
+  { 
+    "language" : "sr_cir",
     "content"  : [{"id" : 158, "revision" : 0, "author" : "Author XYZ"     , "time" : 12323192},]
   }                
 ]
