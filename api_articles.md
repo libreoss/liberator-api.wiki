@@ -20,8 +20,13 @@ Retrieves the list of all articles meeting given criteria.
 [
   { 
     "titles"       : [ 
-                       {"id" : 13, "language" : "sr_lat", "title" : "Example title 1"}, 
-                       {"id" : 14, "language" : "sr_cir", "title" : "Example title 2"} 
+                       {"id"       : 13, 
+                        "language" : "sr_lat", 
+                        "title"    : "Example title 1"
+                       }, 
+                       {"id"       : 14, 
+                        "language" : "sr_cir", 
+                        "title"    : "Example title 2"} 
                      ],
     "author"       : { "id" : 18, "name" : "Author Authorous" },
     "serie_id"     : 23,
@@ -42,13 +47,16 @@ Adds new Article and Article Title objects and connects them.
 ``` json
 --->
 {
-   "article_title" : { "language"  : "sr_lat", "title" : "Example title 2"},
-   "article"       : { "author_id" : 13, "serie_id" : null, "serie_part" : null},
+   "article_title" : { "language"  : "sr_lat", 
+                       "title"     : "Example title 2"},
+   "article"       : { "author_id" : 13, 
+                       "serie_id"  : null, 
+                       "part"      : null},
 }
 
 <---
 {
-   "article_title" : { "status" : 0, "id" : 128 },
+   "article_title" : { "status" : 0, "id" : 128, "revision" },
    "article"       : { "status" : 0, "id" : 16  },
 }
 ```
