@@ -12,10 +12,12 @@ Should get info on particular Article.
 {}
 <--
 {
-  "id"           : 128,
-  "state"        : "original",
-  "section_id"   : null,
-  "section_part" : null,
-  "issue_id"     : 18,
+  "id"             : 128,
+  "state"          : "original",
+  "section_id"     : null,
+  "section_part"   : null,
+  "issue_id"       : 18,
+  "title_id_arr"   : [ 23, 42 ],
+  "content_id_arr" : [ 512, 128 ],
 }
 ```
