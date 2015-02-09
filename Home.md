@@ -6,14 +6,16 @@ Here are some features we plan to support in the shortest time possible! :)
 
 Liberator provides a REST API for writing frontends. Specification is still in the design phase but here's what we have for now. [[rest-api-v1]]
 
-Current desing docs are here: https://etherpad.mozilla.org/TNO2UUGGGf
+Etherpad doc is no longer valid. From now on, use API specification from this wiki. See pages linked below.
 
-API can be accessed on this URL: http://192.168.66.6:8080/api/v1
+~~Current desing docs are here: https://etherpad.mozilla.org/TNO2UUGGGf~~
 
 - [[/articles/ | api_articles]]
 - [[/articles/:id | api_articles_id]]
 - [[/articles/:id/content | api_articles_id_content]]
 - [[/articles/:id/content/:id | api_articles_id_content_id]]
+
+API can be accessed on this URL: http://192.168.66.6:8080/api/v1
 
 ## Automated Testing
 
