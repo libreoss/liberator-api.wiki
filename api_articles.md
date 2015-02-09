@@ -5,38 +5,53 @@ This endpoint should provide access to list of all articles in the liberator dat
 Implements: GET, POST
 
 ### GET
-Retrieves the list of all articles meeting give criteria.
+Retrieves the list of all articles meeting given criteria.
 
-| parameter | description      |
-|----------:|------------------|
-|sort       | sorting criteria |
-|filter     | filter criteria  |
-|count      | n-elements to get|
-|offset     | used for pagination |
+``` json
+---> 
+{
+   "sort" : { "type" : "author", "order" : -1 },
+   "filter": { "type" : "author", "value" : "Authorous"},
+   "count": 15,
+   "offs" : 1, 
+}
 
-#### Response
-
-- Article List
- - Article Row
-  - Article Titles : { id, language, title }
-  - Author : {id, username }
-  - Serie Title : { serie ID, serie title, language }
-  - Serie Part
-  - Section ID
-  - Issue ID
-  - has Article Content - {id, language, revision }
-  - State
+<---
+[
+  { 
+    "titles"       : [ 
+                       {"id" : 13, "language" : "sr_lat", "title" : "Example title 1"}, 
+                       {"id" : 14, "language" : "sr_cir", "title" : "Example title 2"} 
+                     ],
+    "author"       : { "id" : 18, "name" : "Author Authorous" },
+    "serie_id"     : 23,
+    "serie_part"   : 1,
+    "issue_id"     : null,
+    "content"      : [
+                       { "id" : 128, "language" : "sr_lat", "rev" : 0 },
+                       { "id" : 129, "language" : "sr_cir", "rev" : 3 },
+                     ],
+    "state"        : "original",
+  }
+]
+```
 
 ### POST
 Adds new Article and Article Title objects and connects them.
 
-- Article Title
- - Language ID
- - Title
-- Article
- - Author ID
- - Serie ID (can be null)
- - Serie Part (can be null)
+``` json
+--->
+{
+   "article_title" : { "language"  : "sr_lat", "title" : "Example title 2"},
+   "article"       : { "author_id" : 13, "serie_id" : null, "serie_part" : null},
+}
+
+<---
+{
+   "article_title" : { "status" : 0, "id" : 128 },
+   "article"       : { "status" : 0, "id" : 16  },
+}
+```
 
 ### PUT/PATCH
 PUT and PATCH should be prohibited. Changing data for some particular Article should be done on `/article/:id`.
