@@ -20,11 +20,11 @@ client <--- server - { "verbosity" : 0 }
   "section_id"     : null,
   "section_part"   : null,
   "issue_id"       : 18,
-  "title_id_arr"   : [
+  "titles"         : [
                       { "language_id" : 1, "id" : 18  }, 
                       { "language_id" : 2, "id" : 23  },
                      ],
-  "content_id_arr" : [
+  "contents"       : [
                       { "language_id" : 1, "id" : 512 }, 
                       { "language_id" : 2, "id" : 128 },
                      ],
