@@ -16,7 +16,7 @@ client ---> server
    "offs" : 1, 
 }
 
-<---
+client <--- server
 [
   { 
     "titles"       : [ 
