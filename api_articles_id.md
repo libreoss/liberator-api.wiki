@@ -16,6 +16,7 @@ client ---> server
 client <--- server - { "verbosity" : 0 }
 {
   "id"             : 128,
+  "author"         : 3,
   "state_id"       : 3,
   "section_id"     : null,
   "serie"          : {"id" : null, "part" : null},
@@ -34,9 +35,10 @@ client <--- server - { "verbosity" : 0 }
 client <--- server - { "verbosity" : 1 }
 {
   "id"             : 128,
+  "author"         : { "id" : 3, "name" : "Author Authorous" },
   "state_id"       : 3,
   "section_id"     : null,
-  "section_part"   : null,
+  "serie"          : {"id" : null, "name" : "Serie name", "part" : null},
   "issue_id"       : 18,
   "titles"         : [
                       { "language_id" : 1, 
@@ -57,6 +59,7 @@ client <--- server - { "verbosity" : 1 }
 client <--- server - { "verbosity" : 2 }
 {
   "id"             : 128,
+  "author"         : { "id" : 3, "name" : "Author Authorous" },
   "state_id"       : 3,
   "section_id"     : null,
   "section_part"   : null,
@@ -71,17 +74,19 @@ client <--- server - { "verbosity" : 2 }
                         "id"          : 23 },
                      ],
   "contents"       : [
-                      { "language_id" : 1,
-                        "id"          : 512,
-                        "revision"    : 12,
-                        "time"        : 123152,
-                        "content"     : "really long long content\n ...",
+                      { "language_id"     : 1,
+                        "id"              : 512,
+                        "revision"        : 12,
+                        "revision_author" : { "id" : 13, "name" : "Somebody" },
+                        "time"            : 123152,
+                        "content"         : "really long long content\n ...",
                       }, 
-                      { "language_id" : 2,
-                        "id"          : 513,
-                        "revision"    : 2,
-                        "time"        : 123172,
-                        "content"     : "really long long content 2\n ...",
+                      { "language_id"     : 2,
+                        "id"              : 513,
+                        "revision"        : 2,
+                        "revision_author" : { "id" : 13, "name" : "Nobody" },
+                        "time"            : 123172,
+                        "content"         : "really long long content 2\n ...",
                       },
                      ],
 }
