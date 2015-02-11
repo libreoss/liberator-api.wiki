@@ -10,10 +10,8 @@ Retrieves the list of all articles meeting given criteria.
 ``` json
 client ---> server
 {
-   "sort" : [{ "field":"author", "order" : 0 }],
-   "filter": {"author_id":1, "state_id":3},
-   "count": 15,
-   "offs" : 1, 
+   "sort"  : [{ "field":"author", "order" : 0 }],
+   "filter": {"author_id":1, "state_id":3}, 
 }
 
 client <--- server
@@ -29,14 +27,14 @@ client <--- server
                         "title"    : "Example title 2"} 
                      ],
     "author"       : { "id" : 18, "name" : "Author Authorous" },
-    "serie_id"     : 23,
+    "serie"        : { "id" : 23, "name" : "Beagle Bone Black" },
     "serie_part"   : 1,
     "issue_id"     : null,
     "content"      : [
                        { "id" : 128, "language" : "sr_lat", "rev" : 0 },
                        { "id" : 129, "language" : "sr_cir", "rev" : 3 },
                      ],
-    "state"        : "original",
+    "state_id"     : 1,
   }
 ]
 ```
