@@ -13,7 +13,7 @@ client ---> server
   "verbosity" : 1,
 }
 
-client <--- server - { "verbosity" : 0 }
+client <--- server - { "verbosity" : 1 }
 {
   "id"             : 128,
   "state_id"       : 3,
