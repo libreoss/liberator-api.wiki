@@ -18,7 +18,7 @@ client <--- server - { "verbosity" : 0 }
   "id"             : 128,
   "state_id"       : 3,
   "section_id"     : null,
-  "section_part"   : null,
+  "serie"          : {"id" : null, "part" : null},
   "issue_id"       : 18,
   "titles"         : [
                       { "language_id" : 1, "id" : 18  }, 
