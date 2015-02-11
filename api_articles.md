@@ -10,7 +10,7 @@ Retrieves the list of all articles meeting given criteria.
 ``` json
 client ---> server
 {
-   "sort" : { "field" : [{ "field":"author", "order" : 0 }] },
+   "sort" : [{ "field":"author", "order" : 0 }],
    "filter": {"author_id":1, "state_id":3},
    "count": 15,
    "offs" : 1, 
