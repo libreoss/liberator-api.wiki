@@ -18,21 +18,21 @@ client <--- server
 [
   { 
     "titles"       : [ 
-                       {"id"       : 13, 
-                        "language" : "sr_lat", 
-                        "title"    : "Example title 1"
+                       {"id"          : 13, 
+                        "language_id" : 1, 
+                        "title"       : "Example title 1"
                        }, 
-                       {"id"       : 14, 
-                        "language" : "sr_cir", 
-                        "title"    : "Example title 2"} 
+                       {"id"          : 14, 
+                        "language_id" : 2, 
+                        "title"       : "Example title 2"} 
                      ],
     "author"       : { "id" : 18, "name" : "Author Authorous" },
     "serie"        : { "id" : 23, "name" : "Beagle Bone Black" },
     "serie_part"   : 1,
     "issue_id"     : null,
     "content"      : [
-                       { "id" : 128, "language" : "sr_lat", "rev" : 0 },
-                       { "id" : 129, "language" : "sr_cir", "rev" : 3 },
+                       { "id" : 128, "language_id" : 1, "rev" : 0 },
+                       { "id" : 129, "language_id" : 2, "rev" : 3 },
                      ],
     "state_id"     : 1,
   }
@@ -45,8 +45,8 @@ Adds new Article and Article Title objects and connects them.
 ``` json
 --->
 {
-   "article_title" : { "language"  : "sr_lat", 
-                       "title"     : "Example title 2"},
+   "article_title" : { "language_id"  : 1, 
+                       "title"        : "Example title 2"},
    "article"       : { "author_id" : 13, 
                        "serie_id"  : null, 
                        "part"      : null},
