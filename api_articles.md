@@ -10,12 +10,12 @@ Retrieves the list of all articles meeting given criteria.
 ``` json
 client ---> server
 {
-   "format": "default",
-   "sort"  : [{ "field":"author", "order"    : 0 }],
-   "filter":  { "author_id":1   , "state_id" : 3 }, 
+   "verbosity" : 1,
+   "sort"      : [{ "field":"author", "order"    : 0 }],
+   "filter"    :  { "author_id":1   , "state_id" : 3 }, 
 }
 
-client <--- server { "format": "default"}
+client <--- server { "verbosity": 1}
 [
   { 
     "titles"       : [ 
@@ -39,7 +39,7 @@ client <--- server { "format": "default"}
   }
 ]
 
-client <--- server { "format": "short"}
+client <--- server { "verbosity" : 0 }
 [
   { 
     "titles"       : [ 13, 14, 2 ],
