@@ -38,6 +38,19 @@ client <--- server { "format": "default"}
     "state_id"     : 1,
   }
 ]
+
+client <--- server { "format": "short"}
+[
+  { 
+    "titles"       : [ 13, 14, 2 ],
+    "author"       : 18,
+    "serie"        : 23,
+    "serie_part"   : 1,
+    "issue_id"     : null,
+    "content"      : [ 128, 129 ],
+    "state_id"     : 1,
+  }
+]
 ```
 
 ### POST
