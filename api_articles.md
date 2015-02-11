@@ -11,7 +11,7 @@ Retrieves the list of all articles meeting given criteria.
 client ---> server
 {
    "sort" : { "field" : [{ "field":"author", "order" : 0 }] },
-   "filter": { "type" : {"author_id":1, "state_id":3} },
+   "filter": {"author_id":1, "state_id":3},
    "count": 15,
    "offs" : 1, 
 }
