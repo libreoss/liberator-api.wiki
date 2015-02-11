@@ -1,6 +1,6 @@
 Endpoint for accessing particular article by ID. Article ID can and should be extracted from the URL.
 
-`/api/v1/:id`
+`/api/v1/articles/:id`
 
 Implements GET and PATCH.
 
