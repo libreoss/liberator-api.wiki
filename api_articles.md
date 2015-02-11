@@ -28,8 +28,8 @@ client <--- server { "verbosity": 1}
                         "title"       : "Example title 2"} 
                      ],
     "author"       : { "id" : 18, "name" : "Author Authorous" },
-    "serie"        : { "id" : 23, "name" : "Beagle Bone Black" },
-    "serie_part"   : 1,
+    "serie"        : { "id" : 23, "name" : "Beagle Bone Black", "part" : 1 },
+    "section_id"   : 7,
     "issue_id"     : null,
     "content"      : [
                        { "id" : 128, "language_id" : 1, "rev" : 0 },
