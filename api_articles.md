@@ -8,10 +8,10 @@ Implements: GET, POST
 Retrieves the list of all articles meeting given criteria.
 
 ``` json
----> 
+client ---> server
 {
-   "sort" : { "type" : "author", "order" : -1 },
-   "filter": { "type" : "author", "value" : "Authorous"},
+   "sort" : { "field" : [{ "field":"author", "order" : 0 }],
+   "filter": { "type" : {"author_id":1, "state_id":3} },
    "count": 15,
    "offs" : 1, 
 }
