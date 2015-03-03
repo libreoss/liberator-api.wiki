@@ -75,3 +75,51 @@ Adds new Article and Article Title objects and connects them.
 
 ### PUT/PATCH
 PUT and PATCH should be prohibited. Changing data for some particular Article should be done on `/article/:id`.
+
+
+### Working example
+```json
+{
+    "state": "1",
+    "authors": ["1"],
+    "titles": [{
+        "title": "Article Title",
+        "language": "1"
+     }], 
+    "contents": [{
+        "content": "Article content",
+        "language": "1"
+    }]
+}
+```
+
+Result:
+```json
+{
+    "id": 1, 
+    "authors": [
+        1
+    ], 
+    "state": 1, 
+    "section": null, 
+    "serie": null, 
+    "serie_part": null, 
+    "issue": null, 
+    "titles": [
+        {
+            "title": "Article Title", 
+            "language": 1, 
+            "revision": null, 
+            "revision_author": 1
+        }
+    ], 
+    "contents": [
+        {
+            "content": "Article content", 
+            "language": 1, 
+            "revision": null, 
+            "revision_author": 1
+        }
+    ]
+}
+```
