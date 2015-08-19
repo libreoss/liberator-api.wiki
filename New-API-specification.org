@@ -141,7 +141,7 @@
 
 ** Notes 
 
-when using POST method, in fields that require above specified objects, it is enough to just put id of object, not all information
+*NOTE 1:* when using POST method, in fields that require above specified objects, it is enough to just put id of object, not all information
 
 Example:
 
@@ -158,3 +158,5 @@ Example:
   }
 
 #+END_EXAMPLE
+
+*NOTE 2:* if date field is not specified or is null, use date of current day
