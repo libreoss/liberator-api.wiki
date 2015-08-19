@@ -23,7 +23,7 @@
 
 | Field name | Type                  |
 | id         | integer               |
-| article    | integer               |
+| article    | Article object        |
 | language   | Language object       |
 | author     | User without password |
 | date       | Date                  |
