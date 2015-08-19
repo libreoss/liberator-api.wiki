@@ -37,7 +37,7 @@
 
 | Field name | Type                  |
 | id         | integer               |
-| article    | integer               |
+| article    | Article object        |
 | author     | User without password |
 | date       | Date                  |
 | text       | string                |
@@ -82,9 +82,9 @@
 
 *** Fields
 
-| Field name | Type    |
-| article    | integer |
-| url        | string  |
+| Field name | Type           |
+| article    | Article object |
+| url        | string         |
 
 ** User 
 
@@ -127,10 +127,12 @@
 | =/sections/=                          | POST   | Section object w/o id     | Section object                                    | Create new section                                       |
 | =/sections/:id/=                      | GET    | id                        | Section object                                    | Get section                                              |
 | =/sections/:id/=                      | DELETE | id                        | none                                              | Delete section                                           |
+| =/sections/:id/articles/=             | GET    | id                        | List of Article objects                           | Get all articles in specified section                    |
 | =/issues/=                            | GET    | none                      | List of Issue objects                             | Get all issues                                           |
 | =/issues/=                            | POST   | Issue object w/o id       | Issue object                                      | Create new issue                                         |
 | =/issues/:id/=                        | GET    | id                        | Issue object                                      | Get issue                                                |
 | =/issues/:id/=                        | POST   | Issue object              | Issue object                                      | Update issue                                             |
+| =/issues/:id/articles/=               | GET    | id                        | List of Article objects                           | Get all articles in specified issue                      |
 | =/states/=                            | GET    | none                      | List of State objects                             | List all available states                                |
 | =/users/=                             | GET    | none                      | List of User objects                              | Get list of all users                                    |
 | =/users/:id/=                         | GET    | id                        | User object                                       | Get information of specified user                        |
