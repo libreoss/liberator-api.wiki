@@ -13,6 +13,7 @@
 | section    | Section object or null                                                                               |
 | Issue      | Issue object or null                                                                                 |
 | comments   | List of Comments objects                                                                             |
+| media      | List of media objects                                                                                |
 
 
 
@@ -90,6 +91,14 @@
 | name       | string  |
 | order      | integer |
 
+** Media
+
+*** Fields
+
+| Field name | Type    |
+| article    | integer |
+| url        | string  |
+
 ** User 
 
 *** Fields 
@@ -98,6 +107,8 @@
 | id          | integer |
 | username    | string  |
 | =full_name= | string  |
+
+
 
 
 
