@@ -25,19 +25,19 @@
 | article    | integer                  |
 | language   | Language object          |
 | revisions  | List of Revision objects |
-| state      | State object (required)  |
 
 ** Revision
 
 *** Fields
 
-| Field name      | Type                  |
-| id              | integer               |
-| content         | integer               |
-| author          | User without password |
-| date            | Date                  |
-| title           | string                |
-| text            | string                |
+| Field name | Type                  |
+| id         | integer               |
+| content    | integer               |
+| author     | User without password |
+| date       | Date                  |
+| title      | string                |
+| text       | string                |
+| state      | State object          |
 
 ** Comment
 
@@ -138,3 +138,23 @@
 
 
 
+
+** Notes 
+
+when using POST method, in fields that require above specified objects, it is enough to just put id of object, not all information
+
+Example:
+
+#+BEGIN_EXAMPLE
+
+  POST /articles/ 
+
+  {
+          "author": 25,
+          "contents": [],
+          "section": 2,
+          "issue": null,
+          "comments": []
+  }
+
+#+END_EXAMPLE
