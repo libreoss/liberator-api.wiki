@@ -25,6 +25,10 @@
 | article    | integer                  |
 | language   | Language object          |
 | revisions  | List of Revision objects |
+| state      | State object             |
+
+
+*NOTE:* state field here shows latest state for this language, in revisions there is specified state for each revision
 
 ** Revision
 
