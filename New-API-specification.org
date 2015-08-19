@@ -1,0 +1,140 @@
+
+* Object definitions
+
+** Article 
+
+
+*** Fields 
+
+| Field name | Type                                                                                                 |
+| id         | integer                                                                                              |
+| author     | User without password                                                                                |
+| contents   | list of Content objects as hyperlink (e.g. [[http://liberator.lugons.org/api/v1/articles/23/contents/]]) |
+| section    | Section object or null                                                                               |
+| Issue      | Issue object or null                                                                                 |
+| state      | State object (required)                                                                              |
+| comments   | List of Comments objects                                                                             |
+
+
+
+** Content
+
+*** Fields
+
+| Field name | Type                     |
+| id         | integer                  |
+| article    | integer                  |
+| language   | Language object          |
+| revisions  | List of Revision objects |
+
+** Revision
+
+*** Fields
+
+| Field name      | Type                  |
+| id              | integer               |
+| content         | integer               |
+| author          | User without password |
+| date            | Date                  |
+| title           | string                |
+| text            | string                |
+
+** Comment
+
+*** Fields
+
+| Field name | Type                  |
+| id         | integer               |
+| article    | integer               |
+| author     | User without password |
+| date       | Date                  |
+| text       | string                |
+
+** Language
+
+*** Fields
+
+| Field name | Type    |
+| id         | integer |
+| name       | string  |
+
+** Section
+
+*** Fields
+
+| Field name | Type    |
+| id         | integer |
+| name       | string  |
+
+** Issue 
+
+*** Fields
+
+| Field name      | Type         |
+| id              | integer      |
+| name            | string       |
+| special         | boolean      |
+| published       | boolean      |
+| publishing_date | Date or null |
+
+** State 
+
+*** Fields
+
+| Field name | Type    |
+| id         | integer |
+| name       | string  |
+| order      | integer |
+
+** User 
+
+*** Fields 
+
+| Field name  | Type    |
+| id          | integer |
+| username    | string  |
+| =full_name= | string  |
+
+
+
+* API endpoints 
+
+** Specification
+
+| Location                   | Method | Parameters                           | Returns                                      | Description                              |
+| =/articles/=               | GET    | none                                 | List of Article objects                      | Get list of all articles                 |
+| =/articles/=               | POST   | Article object without id            | none                                         | Create new article                       |
+| =/articles/:id/=           | GET    | id - article id                      | Article object                               | Get specified article                    |
+| =/articles/:id/=           | POST   | Article object                       | Article object                               | Update specified article                 |
+| =/articles/:id/=           | DELETE | id - article id                      | none                                         | Delete specified article                 |
+| =/articles/:id/contents/=  | GET    | none                                 | List of Content objects with article_id = id | Get contents of article                  |
+| =/articles/:id/contents/=  | POST   | Content object w/o id and article_id | Content object                               | Create new content for specified article |
+| =/contents/=               | GET    | none                                 | List of Content objects                      | Get list of all available contents       |
+| =/contents/=               | POST   | Content object w/o id                | Content object                               | Create new content                       |
+| =/contents/:id/=           | GET    | id                                   | Content object                               | Get specified content                    |
+| =/contents/:id/=           | POST   | Content object                       | Content object                               | Update content                           |
+| =/contents/:id/revisions/= | GET    | none                                 | List of Revision objects                     | Get all revisions for specified content  |
+| =/contents/:id/revisions/= | POST   | Revision object w/o id               | Revision object                              | Add new revision                         |
+| =/comments/=               | GET    | none                                 | List of Comment objects                      | Get list of all comments                 |
+| =/comments/=               | POST   | Comment object w/o id                | Comment object                               | Create new comment                       |
+| =/comments/:id/=           | GET    | id                                   | CommentObject                                | Get specified comment                    |
+| =/comments/:id/=           | DELETE | id                                   | none                                         | Delete specified comment                 |
+| =/languages/=              | GET    | none                                 | List of Language objects                     | Get all languages                        |
+| =/languages/=              | POST   | Language object w/o id               | LanguageObject                               | Create new language                      |
+| =/languages/:id/=          | GET    | id                                   | Language object                              | Get language                             |
+| =/languages/:id/=          | DELETE | id                                   | none                                         | Delete language                          |
+| =/sections/=               | GET    | none                                 | List of Section objects                      | Get all sections                         |
+| =/sections/=               | POST   | Section object w/o id                | Section object                               | Create new section                       |
+| =/sections/:id/=           | GET    | id                                   | Section object                               | Get section                              |
+| =/sections/:id/=           | DELETE | id                                   | none                                         | Delete section                           |
+| =/issues/=                 | GET    | none                                 | List of Issue objects                        | Get all issues                           |
+| =/issues/=                 | POST   | Issue object w/o id                  | Issue object                                 | Create new issue                         |
+| =/issues/:id/=             | GET    | id                                   | Issue object                                 | Get issue                                |
+| =/issues/:id/=             | POST   | Issue object                         | Issue object                                 | Update issue                             |
+| =/states/=                 | GET    | none                                 | List of State objects                        | List all available states                |
+| =/users/=                  | GET    | none                                 | List of User objects                         | Get list of all users                    |
+| =/users/:id/=              | GET    | id                                   | User object                                  | Get information of specified user        |
+
+
+
+
