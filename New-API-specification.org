@@ -12,7 +12,6 @@
 | contents   | list of Content objects as hyperlink (e.g. [[http://liberator.lugons.org/api/v1/articles/23/contents/]]) |
 | section    | Section object or null                                                                               |
 | Issue      | Issue object or null                                                                                 |
-| state      | State object (required)                                                                              |
 | comments   | List of Comments objects                                                                             |
 
 
@@ -26,6 +25,7 @@
 | article    | integer                  |
 | language   | Language object          |
 | revisions  | List of Revision objects |
+| state      | State object (required)  |
 
 ** Revision
 
