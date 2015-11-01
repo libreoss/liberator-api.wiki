@@ -11,7 +11,7 @@
 | author     | User without password                                                                                |
 | contents   | list of Content objects as hyperlink (e.g. [[http://liberator.lugons.org/api/v1/articles/23/contents/]]) |
 | section    | Section object or null                                                                               |
-| Issue      | Issue object or null                                                                                 |
+| Issues     | List of Issue objects or null                                                                        |
 | comments   | List of Comments objects                                                                             |
 | media      | List of media objects                                                                                |
 
