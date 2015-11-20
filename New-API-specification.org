@@ -8,7 +8,7 @@
 
 | Field name | Type                                                                                                 |
 | id         | integer                                                                                              |
-| author     | User without password                                                                                |
+| authors    | List of User objects                                                                                 |
 | contents   | list of Content objects as hyperlink (e.g. [[http://liberator.lugons.org/api/v1/articles/23/contents/]]) |
 | section    | Section object or null                                                                               |
 | Issues     | List of Issue objects or null                                                                        |
