@@ -4,8 +4,6 @@
 ** Article 
 
 
-*** Fields 
-
 | Field name | Type                                                                                                 |
 | id         | integer                                                                                              |
 | authors    | List of User objects                                                                                 |
@@ -19,8 +17,6 @@
 
 ** Content
 
-*** Fields
-
 | Field name | Type                  |
 | id         | integer               |
 | article    | Article object        |
@@ -33,8 +29,6 @@
 
 ** Comment
 
-*** Fields
-
 | Field name | Type                  |
 | id         | integer               |
 | article    | Article object        |
@@ -44,23 +38,17 @@
 
 ** Language
 
-*** Fields
-
 | Field name | Type    |
 | id         | integer |
 | name       | string  |
 
 ** Section
 
-*** Fields
-
 | Field name | Type    |
 | id         | integer |
 | name       | string  |
 
 ** Issue 
-
-*** Fields
 
 | Field name      | Type         |
 | id              | integer      |
@@ -71,8 +59,6 @@
 
 ** State 
 
-*** Fields
-
 | Field name | Type    |
 | id         | integer |
 | name       | string  |
@@ -80,15 +66,12 @@
 
 ** Media
 
-*** Fields
-
 | Field name | Type           |
 | article    | Article object |
 | url        | string         |
 
 ** User 
 
-*** Fields 
 
 | Field name  | Type    |
 | id          | integer |
@@ -107,14 +90,14 @@
 | =/articles/=                          | GET    | none                      | List of Article objects                           | Get list of all articles                                 |
 | =/articles/=                          | POST   | Article object without id | none                                              | Create new article                                       |
 | =/articles/:id/=                      | GET    | id - article id           | Article object                                    | Get specified article                                    |
-| =/articles/:id/=                      | POST   | Article object            | Article object                                    | Update specified article                                 |
+| =/articles/:id/=                      | PUT    | Article object            | Article object                                    | Update specified article                                 |
 | =/articles/:id/=                      | DELETE | id - article id           | none                                              | Delete specified article                                 |
 | =/articles/:id/:languageid/latest/=   | GET    | id and languageid         | Content object for specified article and language | Get latest revision for specified article and language   |
 | =/articles/:id/:languageid/revisions= | GET    | id and languageid         | List of Content objects                           | Get list of revisions for specified article and language |
 | =/contents/=                          | GET    | none                      | List of Content objects                           | Get list of all available contents                       |
 | =/contents/=                          | POST   | Content object w/o id     | Content object                                    | Create new content                                       |
 | =/contents/:id/=                      | GET    | id                        | Content object                                    | Get specified content                                    |
-| =/contents/:id/=                      | POST   | Content object            | Content object                                    | Update content                                           |
+| =/contents/:id/=                      | PUT    | Content object            | Content object                                    | Update content                                           |
 | =/comments/=                          | GET    | none                      | List of Comment objects                           | Get list of all comments                                 |
 | =/comments/=                          | POST   | Comment object w/o id     | Comment object                                    | Create new comment                                       |
 | =/comments/:id/=                      | GET    | id                        | CommentObject                                     | Get specified comment                                    |
@@ -137,10 +120,6 @@
 | =/users/=                             | GET    | none                      | List of User objects                              | Get list of all users                                    |
 | =/users/:id/=                         | GET    | id                        | User object                                       | Get information of specified user                        |
 
-
-
-
-
 ** Notes 
 
 *NOTE 1:* when using POST method, in fields that require above specified objects, it is enough to just put id of object, not all information
@@ -152,7 +131,7 @@ Example:
   POST /articles/ 
 
   {
-          "author": 25,
+          "authors": [25],
           "contents": [],
           "section": 2,
           "issue": null,
