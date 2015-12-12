@@ -86,39 +86,39 @@
 
 ** Specification
 
-| Location                              | Method | Parameters                | Returns                                           | Description                                              |
-| =/articles/=                          | GET    | none                      | List of Article objects                           | Get list of all articles                                 |
-| =/articles/=                          | POST   | Article object without id | none                                              | Create new article                                       |
-| =/articles/:id/=                      | GET    | id - article id           | Article object                                    | Get specified article                                    |
-| =/articles/:id/=                      | PUT    | Article object            | Article object                                    | Update specified article                                 |
-| =/articles/:id/=                      | DELETE | id - article id           | none                                              | Delete specified article                                 |
-| =/articles/:id/:languageid/latest/=   | GET    | id and languageid         | Content object for specified article and language | Get latest revision for specified article and language   |
-| =/articles/:id/:languageid/revisions= | GET    | id and languageid         | List of Content objects                           | Get list of revisions for specified article and language |
-| =/contents/=                          | GET    | none                      | List of Content objects                           | Get list of all available contents                       |
-| =/contents/=                          | POST   | Content object w/o id     | Content object                                    | Create new content                                       |
-| =/contents/:id/=                      | GET    | id                        | Content object                                    | Get specified content                                    |
-| =/contents/:id/=                      | PUT    | Content object            | Content object                                    | Update content                                           |
-| =/comments/=                          | GET    | none                      | List of Comment objects                           | Get list of all comments                                 |
-| =/comments/=                          | POST   | Comment object w/o id     | Comment object                                    | Create new comment                                       |
-| =/comments/:id/=                      | GET    | id                        | CommentObject                                     | Get specified comment                                    |
-| =/comments/:id/=                      | DELETE | id                        | none                                              | Delete specified comment                                 |
-| =/languages/=                         | GET    | none                      | List of Language objects                          | Get all languages                                        |
-| =/languages/=                         | POST   | Language object w/o id    | LanguageObject                                    | Create new language                                      |
-| =/languages/:id/=                     | GET    | id                        | Language object                                   | Get language                                             |
-| =/languages/:id/=                     | DELETE | id                        | none                                              | Delete language                                          |
-| =/sections/=                          | GET    | none                      | List of Section objects                           | Get all sections                                         |
-| =/sections/=                          | POST   | Section object w/o id     | Section object                                    | Create new section                                       |
-| =/sections/:id/=                      | GET    | id                        | Section object                                    | Get section                                              |
-| =/sections/:id/=                      | DELETE | id                        | none                                              | Delete section                                           |
-| =/sections/:id/articles/=             | GET    | id                        | List of Article objects                           | Get all articles in specified section                    |
-| =/issues/=                            | GET    | none                      | List of Issue objects                             | Get all issues                                           |
-| =/issues/=                            | POST   | Issue object w/o id       | Issue object                                      | Create new issue                                         |
-| =/issues/:id/=                        | GET    | id                        | Issue object                                      | Get issue                                                |
-| =/issues/:id/=                        | POST   | Issue object              | Issue object                                      | Update issue                                             |
-| =/issues/:id/articles/=               | GET    | id                        | List of Article objects                           | Get all articles in specified issue                      |
-| =/states/=                            | GET    | none                      | List of State objects                             | List all available states                                |
-| =/users/=                             | GET    | none                      | List of User objects                              | Get list of all users                                    |
-| =/users/:id/=                         | GET    | id                        | User object                                       | Get information of specified user                        |
+| Location                                | Method | Parameters                | Returns                  | Description                                                 |
+| =/articles/=                            | GET    | none                      | List of Article objects  | Get list of all articles                                    |
+| =/articles/=                            | POST   | Article object without id | none                     | Create new article                                          |
+| =/articles/:id/=                        | GET    | id - article id           | Article object           | Get specified article                                       |
+| =/articles/:id/=                        | PUT    | Article object            | Article object           | Update specified article                                    |
+| =/articles/:id/=                        | DELETE | id - article id           | none                     | Delete specified article                                    |
+| =/articles/:id/languages/latest/=       | GET    | id                        | List of Content objects  | Get latest revision for specified article for each language |
+| =/articles/:id//languages/:languageid/= | GET    | id and languageid         | List of Content objects  | Get list of revisions for specified article and language    |
+| =/contents/=                            | GET    | none                      | List of Content objects  | Get list of all available contents                          |
+| =/contents/=                            | POST   | Content object w/o id     | Content object           | Create new content                                          |
+| =/contents/:id/=                        | GET    | id                        | Content object           | Get specified content                                       |
+| =/contents/:id/=                        | PUT    | Content object            | Content object           | Update content                                              |
+| =/comments/=                            | GET    | none                      | List of Comment objects  | Get list of all comments                                    |
+| =/comments/=                            | POST   | Comment object w/o id     | Comment object           | Create new comment                                          |
+| =/comments/:id/=                        | GET    | id                        | CommentObject            | Get specified comment                                       |
+| =/comments/:id/=                        | DELETE | id                        | none                     | Delete specified comment                                    |
+| =/languages/=                           | GET    | none                      | List of Language objects | Get all languages                                           |
+| =/languages/=                           | POST   | Language object w/o id    | LanguageObject           | Create new language                                         |
+| =/languages/:id/=                       | GET    | id                        | Language object          | Get language                                                |
+| =/languages/:id/=                       | DELETE | id                        | none                     | Delete language                                             |
+| =/sections/=                            | GET    | none                      | List of Section objects  | Get all sections                                            |
+| =/sections/=                            | POST   | Section object w/o id     | Section object           | Create new section                                          |
+| =/sections/:id/=                        | GET    | id                        | Section object           | Get section                                                 |
+| =/sections/:id/=                        | DELETE | id                        | none                     | Delete section                                              |
+| =/sections/:id/articles/=               | GET    | id                        | List of Article objects  | Get all articles in specified section                       |
+| =/issues/=                              | GET    | none                      | List of Issue objects    | Get all issues                                              |
+| =/issues/=                              | POST   | Issue object w/o id       | Issue object             | Create new issue                                            |
+| =/issues/:id/=                          | GET    | id                        | Issue object             | Get issue                                                   |
+| =/issues/:id/=                          | POST   | Issue object              | Issue object             | Update issue                                                |
+| =/issues/:id/articles/=                 | GET    | id                        | List of Article objects  | Get all articles in specified issue                         |
+| =/states/=                              | GET    | none                      | List of State objects    | List all available states                                   |
+| =/users/=                               | GET    | none                      | List of User objects     | Get list of all users                                       |
+| =/users/:id/=                           | GET    | id                        | User object              | Get information of specified user                           |
 
 ** Notes 
 
