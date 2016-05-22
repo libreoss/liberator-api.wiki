@@ -82,6 +82,12 @@
 
 
 
+** Limbo 
+
+| Field name | type                                           |
+| words      | List of objects with required attribute 'word' |
+
+
 * API endpoints 
 
 ** Specification
@@ -120,7 +126,7 @@
 | =/users/=                               | GET    | none                       | List of User objects                                                                      | Get list of all users                                                           |
 | =/users/:id/=                           | GET    | id                         | User object                                                                               | Get information of specified user                                               |
 | =/limbo/:username/=                     | GET    | username                   | List of words                                                                             | Get list of words in user's dictionary                                          |
-| =/limbo/:username/=                     | POST   | username and list of words | none                                                                                      | Add words to dictionary                                                         |
+| =/limbo/:username/=                     | PUT    | username and list of words | none                                                                                      | Add words to dictionary                                                         |
 | =/limbo/:username/check=                | POST   | text blob and username     | Returns yes/no in "ok" field and list of suggestions in "suggestions" field if "ok" is no | Checks whether words exists in the local and global disctionary                 |
 | =/limbo/=                               | GET    | none                       | List of words                                                                             | Returns list of words in the global dictionary                                  |
 | =/limbo/=                               | POST   | List of words              | none                                                                                      | Adds words to global dictionary and removes those words from local dictionaries |
@@ -148,3 +154,5 @@ Example:
 #+END_EXAMPLE
 
 *NOTE 2:* if date field is not specified or is null, use date of current day
+
+*NOTE 3:* Replace dots in usernames with underscore when using limbo API. Example: =admin@example.com= becomes =admin@example_com=
